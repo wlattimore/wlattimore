@@ -58,4 +58,4 @@ My method: subtract the prefix from 32 to get host bits, calculate 2 to the powe
 - Begin Week 2 networking topics
 
 ## Weekly Log
-- [date]: Submitted application to Cloud Veterans
+- 12/18/26: Submitted application to Cloud Veterans
