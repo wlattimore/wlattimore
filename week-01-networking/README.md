@@ -12,6 +12,7 @@
 - TryHackMe: "Linux Fundamentals 1"
 - Videos on IP addresses
 - Application submitted to Cloud Veterans
+- Installed Cisco Packet Tracer on my personal laptop
 
 ## What I Learned
 
@@ -54,8 +55,8 @@ My method: subtract the prefix from 32 to get host bits, calculate 2 to the powe
 ## Next Up
 - Practice `10.50.130.77/18`
 - Finish the remaining Cisco NetAcad modules
-- Install Cisco Packet Tracer on my personal laptop
 - Begin Week 2 networking topics
 
 ## Weekly Log
 - 12/18/26: Submitted application to Cloud Veterans
+
