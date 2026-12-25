@@ -52,10 +52,11 @@ Network Address Translation lets devices with private IPs reach the internet. Th
 
 My method: subtract the prefix from 32 to get host bits, calculate 2 to the power of the host bits for the block size, find the multiple at or just below the address, add the block size to find the next block, then step back one for the broadcast and two for the last usable host.
 
-## Next Up
-- Practice `10.50.130.77/18`
-- Finish the remaining Cisco NetAcad modules
-- Begin Week 2 networking topics
+
+## Subnetting Explained: 172.20.100.5/22
+
+32 minus 22 gives 10 host bits. The last octet takes 8 of them, which leaves 2 bits for the third octet. 2 to the power of 2 gives a block size of 4. The third octet counts in multiples of 4, and 100 is itself a multiple of 4, so the network address is 172.20.100.0. The first usable host sits one address up at 172.20.100.1. The next block starts at 172.20.104.0. One address before it, the last octet wraps around, so the broadcast address is 172.20.103.255 and the last usable host is 172.20.103.254.
+
 
 ## Weekly Log
 - 12/18/26: Submitted application to Cloud Veterans
