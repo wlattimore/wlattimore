@@ -1,6 +1,6 @@
 ## About Me
 
-Army veteran and former 91B wheeled vehicle mechanic with 9 years in security operations. I am moving into cloud support, with a path toward cloud security. I am studying networking, Linux, and AWS, and I am targeting the AWS Certified Cloud Practitioner exam. I document every lab and lesson here.
+Army veteran and 91B wheeled vehicle mechanic with 9 years in security operations. I am moving into cloud support, with a path toward cloud security. I am studying networking, Linux, and AWS, and I am targeting the AWS Certified Cloud Practitioner exam. I document every lab and lesson here.
 
 
 ## Learning Roadmap
